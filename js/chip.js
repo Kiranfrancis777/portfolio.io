@@ -84,7 +84,7 @@
     }};
     addEventListener('mousemove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
     function size(){var w=canvas.clientWidth||innerWidth,h=canvas.clientHeight||innerHeight;renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.setSize(w,h,false);cam.aspect=w/h;
-      var mobile=w<900;cam.position.z=mobile?19:11.5;root.position.x=mobile?0:-.9;root.position.y=mobile?-1:.15;cam.updateProjectionMatrix()}
+      var mobile=w<900;cam.position.z=mobile?19:10.6;root.position.x=mobile?0:1.5;root.position.y=mobile?-1:.2;cam.updateProjectionMatrix()}
     addEventListener('resize',size);size();
     if('IntersectionObserver' in window)new IntersectionObserver(function(en){vis=en[0].isIntersecting}).observe(canvas);
     function ease(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
