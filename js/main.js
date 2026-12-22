@@ -83,7 +83,7 @@
   var chip=window.KFChip&&KFChip($('#gl'),function(){return heroP},function(i){layerEls.forEach(function(l,k){l.classList.toggle('on',k===i)})},function(){vOn('')});
   if(!chip){doc.classList.add('no-gl');$('#vctl').style.display='none'}
   else vb.forEach(function(b){b.addEventListener('click',function(){chip.view(b.dataset.v);vOn(b.dataset.v)})});
-  layerEls[0].classList.add('on');
+  
   if(!reduce&&fine){
     addEventListener('mousemove',function(e){
       if(scrollY>innerHeight*1.2)return;
